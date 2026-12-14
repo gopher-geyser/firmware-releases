@@ -1,9 +1,10 @@
 {
-  "version": "1.0.12",
-  "label": "Gopher Geyser Remote Control Firmware v1.0.12",
-  "url": "https://github.com/gopher-geyser/firmware-releases/releases/download/v1.0.12/firmware.bin",
-  "size": 1810672,
-  "sha256": "",
+  "version": "1.0.18",
+  "label": "Gopher Geyser Remote Control Firmware v1.0.18",
+  "url": "https://github.com/gopher-geyser/firmware-releases/releases/download/v1.0.18/firmware.bin",
+  "size": 1450256,
+  "sha256": "19bee6d80e6948d1558fb1270ca3b9428c07c99813bc02057bf47f9fc8213169",
+  "security_version": 1,
   "min_app_version": "1.0.2389",
   "requires_ota_partition": true
 }
